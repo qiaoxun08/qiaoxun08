@@ -8,12 +8,12 @@
 
 ## 命令行与 Agent 工具
 
-| 项目 | 解决什么问题 | 一行试跑 |
+| 项目 | 解决什么问题 | 立即试跑 / 在线页 |
 | --- | --- | --- |
-| [**readme-replay**](https://github.com/qiaoxun08/readme-replay) | 用虚拟时钟录 `155.5 KB` 动图和 `112.1 KB` 宣传视频；按钮改名会让 CI 退出码 `1`。 | `npx github:qiaoxun08/readme-replay demo --video` |
-| [**ui-preflight**](https://github.com/qiaoxun08/ui-preflight) | 在 Chromium 里抓出 6 类手机与可读性问题，跳过正常裁切装饰；附 stdio MCP 与离线 HTML 报告。 | [broken.html](https://github.com/qiaoxun08/ui-preflight/blob/main/examples/broken.html) · `npx -y github:qiaoxun08/ui-preflight mcp` |
-| [**mcp-action-guard**](https://github.com/qiaoxun08/mcp-action-guard) | 零依赖走完预览、脱敏执行、幂等重放、冲突拦截与 SHA-256 还原；附可运行 MCP 示例服务。 | `npx github:qiaoxun08/mcp-action-guard demo` |
-| [**sqlite-restore-drill**](https://github.com/qiaoxun08/sqlite-restore-drill) | 零依赖（Node 22.13+），在 `integrity_check` 报 `ok` 的备份里抓出丢失的附件照片。 | `npx github:qiaoxun08/sqlite-restore-drill demo` |
+| [**readme-replay**](https://github.com/qiaoxun08/readme-replay) | 用虚拟时钟录 `155.5 KB` 动图和 `112.1 KB` 宣传视频；按钮改名会让 CI 退出码 `1`。 | [在线配置器](https://qiaoxun08.github.io/readme-replay/) · `npx github:qiaoxun08/readme-replay demo --video` |
+| [**ui-preflight**](https://github.com/qiaoxun08/ui-preflight) | 在 Chromium 里抓出 6 类手机与可读性问题，跳过正常裁切装饰；附 stdio MCP 与离线 HTML 报告。 | [在线检视](https://qiaoxun08.github.io/ui-preflight/) · `npx -y github:qiaoxun08/ui-preflight mcp` |
+| [**mcp-action-guard**](https://github.com/qiaoxun08/mcp-action-guard) | 零依赖走完预览、脱敏执行、幂等重放、冲突拦截与 SHA-256 还原；支持 Node 20+。 | [在线沙盒](https://qiaoxun08.github.io/mcp-action-guard/) · `npx github:qiaoxun08/mcp-action-guard demo` |
+| [**sqlite-restore-drill**](https://github.com/qiaoxun08/sqlite-restore-drill) | 零依赖（Node 22.13+），在 `integrity_check` 报 `ok` 的备份里抓出丢失的附件照片。 | [故障模拟](https://qiaoxun08.github.io/sqlite-restore-drill/) · `npx github:qiaoxun08/sqlite-restore-drill demo` |
 
 ## 浏览器里直接试的作品
 
@@ -23,7 +23,7 @@
 | [**Micro City Sim**](https://github.com/qiaoxun08/micro-city-sim) | 切换五种天气观察限速变化，复制链接从同一个路口开局。 | [晴天](https://qiaoxun08.github.io/micro-city-sim/?lang=zh&seed=42&weather=clear&time=12&intensity=1&density=46) · [雪夜](https://qiaoxun08.github.io/micro-city-sim/?lang=zh&seed=42&weather=snow&time=21&intensity=1&density=46) |
 | [**Scroll Sprite**](https://github.com/qiaoxun08/scroll-sprite) | 选「小幽灵」，把阻尼从 26 改成 8 点「快滚」，直接复制 React 组件。 | [调参面板](https://qiaoxun08.github.io/scroll-sprite/?lang=zh#playground) |
 | [**Apple UI Craft Skill**](https://github.com/qiaoxun08/apple-ui-craft-skill) | 设计令牌、交互状态矩阵、本地审查 CLI 与可拖动的对比视图。 | [对比视图](https://qiaoxun08.github.io/apple-ui-craft-skill/?lang=zh#proof) |
-| [**Web Design Playbook**](https://github.com/qiaoxun08/web-design-playbook) | 用可下载 CSV 的离线小页面练习首页评审，附 Agent Skill 与检查脚本。 | [离线案例](https://github.com/qiaoxun08/web-design-playbook/blob/main/examples/review.html) |
+| [**Web Design Playbook**](https://github.com/qiaoxun08/web-design-playbook) | 用可下载 CSV 的离线小页面练习首页评审，附 Agent Skill 与检查脚本。 | [在线体验](https://qiaoxun08.github.io/web-design-playbook/) |
 
 ## 一个留在回归测试里的细节
 
