@@ -10,10 +10,10 @@
 
 | 项目 | 解决什么问题 | 立即试跑 / 在线页 |
 | --- | --- | --- |
-| [**readme-replay**](https://github.com/qiaoxun08/readme-replay) | 用虚拟时钟录 `155.5 KB` 动图和 `112.1 KB` 宣传视频；按钮改名会让 CI 退出码 `1`。 | [在线配置器](https://qiaoxun08.github.io/readme-replay/) · `npx github:qiaoxun08/readme-replay demo --video` |
-| [**ui-preflight**](https://github.com/qiaoxun08/ui-preflight) | 在 Chromium 里抓出 6 类手机与可读性问题，跳过正常裁切装饰；附 stdio MCP 与离线 HTML 报告。 | [在线检视](https://qiaoxun08.github.io/ui-preflight/) · `npx -y github:qiaoxun08/ui-preflight mcp` |
-| [**mcp-action-guard**](https://github.com/qiaoxun08/mcp-action-guard) | 零依赖走完预览、脱敏执行、幂等重放、冲突拦截与 SHA-256 还原；支持 Node 20+。 | [在线沙盒](https://qiaoxun08.github.io/mcp-action-guard/) · `npx github:qiaoxun08/mcp-action-guard demo` |
-| [**sqlite-restore-drill**](https://github.com/qiaoxun08/sqlite-restore-drill) | 零依赖（Node 22.13+），在 `integrity_check` 报 `ok` 的备份里抓出丢失的附件照片。 | [故障模拟](https://qiaoxun08.github.io/sqlite-restore-drill/) · `npx github:qiaoxun08/sqlite-restore-drill demo` |
+| [**readme-replay**](https://github.com/qiaoxun08/readme-replay) | 用虚拟时钟录 `155.5 KB` 动图和 `112.1 KB` 宣传视频；按钮改名会让 CI 退出码 `1`。 | [在线配置器](https://qiaoxun08.github.io/readme-replay/) · `npx readme-replay demo --video` |
+| [**ui-preflight**](https://github.com/qiaoxun08/ui-preflight) | 在 Chromium 里抓出 6 类手机与可读性问题，跳过正常裁切装饰；附 stdio MCP 与离线 HTML 报告。 | [在线检视](https://qiaoxun08.github.io/ui-preflight/) · `npx -y ui-preflight mcp` |
+| [**mcp-action-guard**](https://github.com/qiaoxun08/mcp-action-guard) | 零依赖走完预览、脱敏执行、幂等重放、冲突拦截与 SHA-256 还原；支持 Node 20+。 | [在线沙盒](https://qiaoxun08.github.io/mcp-action-guard/) · `npx mcp-action-guard demo` |
+| [**sqlite-restore-drill**](https://github.com/qiaoxun08/sqlite-restore-drill) | 零依赖（Node 22.13+），在 `integrity_check` 报 `ok` 的备份里抓出丢失的附件照片。 | [故障模拟](https://qiaoxun08.github.io/sqlite-restore-drill/) · `npx sqlite-restore-drill demo` |
 
 ## 浏览器里直接试的作品
 
